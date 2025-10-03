@@ -35,7 +35,7 @@ A **comprehensive attendance management system** that includes both **Web App an
 ### Web App
 
 **Dashboard**
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Minor-Project/Automated%20Attedence%20System/a52ee832-b8b1-4021-87f3-fa19eeab8715.jpg)
 
 **Take Attendance**
 ![Take Attendance](screenshots/take_attendance.png)
@@ -49,7 +49,9 @@ A **comprehensive attendance management system** that includes both **Web App an
 ![Login](screenshots/login.png)
 
 **Home Screen**
-![Home](screenshots/home.png)
+### Home Screen
+![Home Screen](Minor-Project/Automated%20Attedence%20System/5f3d32a6-504d-4bdc-9fc0-8d1e1e37f4d7.jpg)
+
 
 ---
 
